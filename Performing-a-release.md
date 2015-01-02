@@ -10,6 +10,8 @@ Perform the release (checks out tag, builds and deploys to Sonatype OSS repo). E
 
     mvn release:perform
 
+Log on to the [OSS Nexus page](https://oss.sonatype.org) and close and release the Super CSV staging repository (without doing this, nothing will get synced to Maven central!).
+
 Deploy the new website to GitHub
 
     cd target/checkout
