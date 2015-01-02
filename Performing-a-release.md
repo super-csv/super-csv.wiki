@@ -1,4 +1,21 @@
-This is a developer guide for performing a release of Super CSV.
+This is a developer guide for performing a release of Super CSV. Before releasing, please make sure you've satisfied the prerequisites below.
+
+## Release process
+
+Prepare the release (removes SNAPSHOTs, creates git tag). Just press enter at the version prompts, and enter your PGP passphrase when prompted.
+
+    mvn release:prepare
+
+Perform the release (checks out tag, builds and deploys to Sonatype OSS repo). Enter your PGP passphrase whe prompted.
+
+    mvn release:perform
+
+Deploy the new website to GitHub
+
+    cd target/checkout
+    mvn site site:stage scm-publish:publish-scm
+
+Upload the distribution (zip file from `target/checkout/super-csv-distribution/target`) to the GitHub release (edit the tag on GitHub), with a link to the latest release notes on the website.
 
 ## Prerequisites
 
