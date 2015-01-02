@@ -18,3 +18,11 @@ Once you have done this, you will need to add the credentials to your Maven `set
       <username>jamesbassett</username>
       <password>notmyrealpassword</password>
     </server>
+
+### PGP keypair
+
+Artifacts deployed to Maven central must be signed, so as documented [here](http://central.sonatype.org/pages/working-with-pgp-signatures.html), you'll need to generate and distribute a PGP keypair. The Maven release plugin will prompt you for the passphrase during the release.
+
+### Java
+
+For consistency, it's recommended to use Oracle JDK 8 (on Linux).
