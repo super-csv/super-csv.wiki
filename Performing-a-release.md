@@ -6,7 +6,7 @@ Prepare the release (removes SNAPSHOTs, creates git tag). Just press enter at th
 
     mvn release:prepare
 
-Perform the release (checks out tag, builds and deploys to Sonatype OSS repo). Enter your PGP passphrase whe prompted.
+Perform the release (checks out tag, builds and deploys to Sonatype OSS repo). Enter your PGP passphrase when prompted.
 
     mvn release:perform
 
